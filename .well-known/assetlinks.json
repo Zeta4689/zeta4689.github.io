@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.luis_henao.TernaTernaCuartaExpo",
+      "sha256_cert_fingerprints": [
+        "26:27:8A:45:AA:06:12:5A:C4:04:D4:FF:E4:26:21:8A:F0:DE:BE:AB:48:B2:CF:82:FC:5C:95:D2:BF:05:D6:3A",
+        "36:11:A8:60:9E:6D:9D:B2:CF:E4:CA:1B:2F:7A:21:E2:2A:15:9B:48:79:9D:41:6C:D5:8B:F8:0E:E6:1B:F6:F9",
+        "83:20:3F:DB:28:59:76:CC:E5:3F:D0:7B:20:1D:3A:69:4E:BE:1A:0F:5B:E3:60:60:3C:04:29:CD:91:91:1C:A9"
+      ]
+    }
+  }
+]
